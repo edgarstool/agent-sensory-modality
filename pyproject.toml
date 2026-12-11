@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "edgars-agent-sensory"
+version = "0.1.0.dev0"
+description = "Experimental deterministic receptor primitives for agent event observations"
+readme = "sensory/README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[tool.setuptools]
+packages = ["sensory"]
