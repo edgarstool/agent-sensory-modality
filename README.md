@@ -19,9 +19,11 @@ Typed conditions, source scope, version and freshness produce SATISFIED, UNSATIS
 
 We investigate late receptor registration, selective attention and evidence-based decisions. Comparisons with specialized baselines have not established superiority. This preview is not a validated token-saving product, security boundary, or interoperability standard.
 
+Read the [research status and reproducibility notes](RESEARCH.md), including negative results and the limits of the current evidence.
+
 ## Support
 
-Help fund reproducible experiments, documentation and independent open-source development. Fiscal sponsorship is being arranged; contributions are not yet confirmed as available.
+Help fund reproducible experiments, documentation and independent open-source development. See the [Manifund research proposal](https://manifund.org/projects/agent-sensory-modality-selective-perception-for-reliable-ai-agents). Fiscal sponsorship is being arranged; funding has not been awarded.
 
 ## License
 
