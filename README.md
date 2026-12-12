@@ -6,12 +6,14 @@ An independent research project by Edgar exploring how AI agents can selectively
 
 ## Try the development preview
 
-Python 3.10+, no runtime dependencies or API keys.
+Python 3.10+, no runtime dependencies or API keys. Run these commands from the repository root.
 
 ```sh
-python -m sensory
-python -m unittest discover -s tests -v
+python3 -m sensory
+python3 -m unittest discover -s tests -v
 ```
+
+If your Python 3.10+ interpreter is available as `python` (for example, in a virtual environment or on Windows), use `python` instead of `python3` in both commands.
 
 Typed conditions, source scope, version and freshness produce SATISFIED, UNSATISFIED or UNKNOWN observations. A match is not permission to execute. Source identifiers and hashes do not authenticate evidence.
 
